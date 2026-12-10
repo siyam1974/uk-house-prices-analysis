@@ -21,6 +21,16 @@ sql/             database schema and analysis queries
 src/             Python pipeline code
 dashboard/       Power BI report
 ```
+## How to run
+
+```
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python -m src.download_data   # downloads 2016-2025 into data/raw
+python -m src.clean           # cleans the data, writes data/processed and docs/cleaning_report.md
+pytest                        # runs the tests
+```
 
 ## Licence and attribution
 
